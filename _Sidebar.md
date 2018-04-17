@@ -7,4 +7,6 @@
 
 [Configuration](Configuration)
 
+[Usage](Usage)
+
 [Future Development](Futures)
