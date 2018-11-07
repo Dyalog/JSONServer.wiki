@@ -1,1 +1,4 @@
-Welcome to the JSONServer wiki!
+Welcome to the JSONServer wiki!  
+  
+This wiki is under construction. For now you can see:
+* [[Installation|Installation]]
