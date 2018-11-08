@@ -1,4 +1,4 @@
-Welcome to the JSONServer wiki!  
+## JSONServer - a Microservice framework for Dyalog APL
   
 This wiki is under construction. For now you can see:
 * [[Prerequisites|Prerequisites]]
