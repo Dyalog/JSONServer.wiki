@@ -16,5 +16,6 @@ The following example script can be found [here](https://github.com/Dyalog/JSONS
 ```
 ##### Try using the ```Reverse``` function:
 ![](https://raw.githubusercontent.com/Dyalog/JSONServer/master/Documentation/Images/Zodiac1.png | width="50")
+<img src="https://raw.githubusercontent.com/Dyalog/JSONServer/master/Documentation/Images/Zodiac1.png" width=60%>
 ##### Try using the ```GetSign``` function:
 ##### Try using the ```GetSignObject``` function:
