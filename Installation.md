@@ -10,7 +10,7 @@ Open Dyalog.
 ##### On Linux, Mac (RIDE):  
 ```]load Source/JSONServer```  
 ##### On Windows:  
-```Options → Configure → SALT → Browser → Choose JSONServer folder → OK → Add → OK```
+```Options → Configure → SALT → Browser → Select JSONServer folder → OK → Add → OK```
 ```]load Source/JSONServer```
 
 ### Docker Deployment
