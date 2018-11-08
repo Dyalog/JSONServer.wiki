@@ -2,7 +2,7 @@ JSONServer can be used:
 * As a [Docker image](https://github.com/Dyalog/JSONServer/tree/master/Docker)
 * As a Dyalog APL [Workspace](https://github.com/Dyalog/JSONServer/tree/master/Distribution)
 ## Table of Contents
-[Run form dyalog](#run-jsonserver-from-dyalog)
+[Run from dyalog](#run-jsonserver-from-dyalog)
 [Docker](#docker-deployment)
 
 ## QuickStart
