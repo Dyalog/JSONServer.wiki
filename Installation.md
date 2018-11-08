@@ -8,11 +8,11 @@ The easiest way to get JSONServer is to [clone this repo](https://github.com/Dya
 ### Run JSONServer from Dyalog
 Open Dyalog.  
 ##### On Linux, Mac (RIDE):  
-```]load Source/JSONServer```  
+* ```]load Source/JSONServer```  
 ##### On Windows:  
-```Options → Configure → SALT → Browser → Select JSONServer folder → OK → Add → OK```  
-Restart Dyalog  
-```]load Source/JSONServer```
+* ```Options → Configure → SALT → Browser → Select JSONServer folder → OK → Add → OK```  
+* Restart Dyalog  
+* ```]load Source/JSONServer```
 
 ### Docker Deployment
 DOCKER DOES NOT CURRENTLY WORK  
