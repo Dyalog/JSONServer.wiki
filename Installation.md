@@ -6,7 +6,7 @@ The easiest way to get JSONServer is to [clone this repo](https://github.com/Dya
 
 ### Run JSONServer from Dyalog
 Open Dyalog.  
-##### On Linux, Mac (RIDE):  
+##### On Linux, Mac (RIDE or bash):  
   ```]load Source/JSONServer```  
 ##### On Windows:  
 1. ```Options → Configure → SALT → Browser → Select JSONServer folder → OK → Add → OK```  
