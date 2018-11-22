@@ -1,4 +1,4 @@
-### Sample server ###
+## Sample server ##
 The following example script can be found [here](https://github.com/Dyalog/JSONServer/blob/master/Demos/Server.demo)
 ```APL
   ]load Source/JSONServer
@@ -14,14 +14,14 @@ The following example script can be found [here](https://github.com/Dyalog/JSONS
 2018/11/08 @ 10:52:22 - Click http://localhost:8080 to access web interface
 0     
 ```
-##### Try using the ```Reverse``` function:
+### Try using the ```Reverse``` function:
 
 <img src="https://raw.githubusercontent.com/Dyalog/JSONServer/master/Documentation/Images/Zodiac1.png" width=60% />  
   
-##### Try using the ```GetSign``` function:  
+### Try using the ```GetSign``` function:  
   
 <img src="https://raw.githubusercontent.com/Dyalog/JSONServer/master/Documentation/Images/Zodiac2.png" width=60% />  
   
-##### Try using the ```GetSignObject``` function:  
+### Try using the ```GetSignObject``` function:  
   
 <img src="https://raw.githubusercontent.com/Dyalog/JSONServer/master/Documentation/Images/Zodiac3.png" width=60% />  
