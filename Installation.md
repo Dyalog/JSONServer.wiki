@@ -5,7 +5,7 @@ JSONServer can be used:
 ## QuickStart
 * You can download [JSONServer.dws](https://github.com/Dyalog/JSONServer/blob/master/Distribution/JSONServer.dws)
 * You can also just [clone this repo](https://github.com/Dyalog/JSONServer.git) 
-* Instructions for the Docker container are [here]
+* Instructions for the Docker container are [here](https://github.com/Dyalog/JSONServer/tree/master/Docker)
 
 ### Run JSONServer from Dyalog
 Open Dyalog.  
