@@ -1,3 +1,6 @@
+## Basic usage
+JSONServer can be used from the Dyalog APL session. Either ```)LOAD Source/JSONServer``` to load the JSONServer.dws workspace, or ```]Load Source/JSONServer``` to load the JSONServer.dyalog namespace.
+
 ## Sample server ##
 The following example script can be found [here](https://github.com/Dyalog/JSONServer/blob/master/Demos/Server.demo)
 ```APL
