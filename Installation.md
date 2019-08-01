@@ -7,11 +7,19 @@ JSONServer can be used:
 * You can also just [clone this repo](https://github.com/Dyalog/JSONServer.git) 
 * Instructions for the Docker container are [here](https://github.com/Dyalog/JSONServer/tree/master/Docker)
 
-### Run JSONServer from Dyalog
-Open Dyalog.  
-##### On Linux, Mac (RIDE or bash):  
-  ```]load Source/JSONServer```  
-##### On Windows:  
-1. ```Options → Configure → SALT → Browser → Select JSONServer folder → OK → Add → OK```  
-2. Restart Dyalog  
-3. ```]load Source/JSONServer```
+### Run JSONServer from Dyalog from any platform
+Replace [JSONServer] with the name of the folder where you've cloned/downloaded JSONServer
+1. Start Dyalog APL.  
+2. Load JSONServer
+  * If you downloaded just the JSONServer.dws workspace \
+```)load [JSONServer]/JSONServer```
+  * If you cloned or downloaded the JSONServer repository \
+```]load [JSONServer]/Source/JSONServer```  
+3. Start JSONServer \
+```JSONServer.Run Port CodeLocation``` \
+where: \
+Port is the port number that you want run on \
+CodeLocation is the folder containing your JSONServer application code
+
+For example, to run the Sample application, (you need to have cloned or downloaded the entire JSONServer repository and not just the workspace) \
+```JSONServer.Run 8080 '[JSONServer]/Sample/'```
